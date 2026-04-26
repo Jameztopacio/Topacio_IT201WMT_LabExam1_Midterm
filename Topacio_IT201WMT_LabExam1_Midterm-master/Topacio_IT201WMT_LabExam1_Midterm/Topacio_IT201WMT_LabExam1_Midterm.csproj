@@ -6,8 +6,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{CA6C746E-7A4C-4922-9E46-B08C4AC2E704}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>Sison_IT202WMT_LabExam1_Midterm</RootNamespace>
-    <AssemblyName>Sison_IT202WMT_LabExam1_Midterm</AssemblyName>
+    <RootNamespace>Topacio_IT201WMT_LabExam1_Midterm</RootNamespace>
+    <AssemblyName>Topacio_IT201WMT_LabExam1_Midterm</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
